@@ -1,0 +1,94 @@
+# OJO AI - Financial Narrative Engine Demo
+
+OJO AI is an interactive frontend prototype that explores a simple idea: personal finance apps should explain money in language people actually read, not bury users in dashboards.
+
+The demo simulates an Open Banking / PSD2 data flow and turns mock bank transactions into clear narrative insights. It was built as a portfolio case study inspired by an Upwork proposal for a lightweight personal finance app with weekly AI-generated digests.
+
+## Why This Exists
+
+The original client brief focused on financially disengaged users: people who do not want to spend time configuring budgets, reading charts, or interpreting raw banking data. The product direction was "low friction, high insight": a weekly digest that helps users understand what matters without demanding constant attention.
+
+OJO AI demonstrates that direction through a small, polished prototype:
+
+- Raw financial data is shown as a PSD2-style JSON payload.
+- A simulated narrative engine processes the transactions.
+- The final dashboard presents plain-language insights, alerts, and behavioral context.
+
+## Demo Scenarios
+
+The prototype includes three financial situations:
+
+- **Duplicate charges**: identifies repeated subscription payments and frames them as immediately recoverable value.
+- **Coffee micro-spending**: groups small recurring purchases and projects their annual impact.
+- **High savings rate**: recognizes disciplined behavior and turns financial progress into positive reinforcement.
+
+## Features
+
+- Interactive scenario selection
+- Mock Open Banking / PSD2 transaction payloads
+- Simulated AI processing terminal
+- Narrative financial dashboard
+- Duplicate transaction highlighting
+- UX insight bubbles explaining design decisions
+- Responsive React UI with motion transitions
+
+## Tech Stack
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Framer Motion
+- Lucide React
+
+## What Is Simulated
+
+This is a frontend prototype, not a production financial app.
+
+- Bank data is mocked.
+- Open Banking integrations are simulated.
+- AI-generated insights are predefined.
+- No real accounts, credentials, or personal financial data are processed.
+
+## Product Direction
+
+If extended into a real MVP, the next layer would include:
+
+- Open Banking integration through PSD2-compatible providers
+- A backend ingestion and normalization pipeline
+- An anomaly and pattern detection service
+- LLM-based insight generation
+- A weekly digest experience through email, web, or mobile
+- User testing around insight relevance and digest frequency
+
+## Getting Started
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the dev server:
+
+```bash
+npm run dev
+```
+
+Run checks:
+
+```bash
+npm run typecheck
+npm run lint
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+## Case Study
+
+For the product and portfolio story behind this prototype, see [CASE_STUDY.md](./CASE_STUDY.md).
+
