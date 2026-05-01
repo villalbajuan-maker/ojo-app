@@ -2,13 +2,19 @@
 
 ## Context
 
-This prototype was created as part of a portfolio-ready response to an Upwork opportunity for a lightweight personal finance product. The client wanted to validate a concept before full development: an app that connects to bank accounts through Open Banking APIs and generates an AI-powered weekly digest.
+This prototype was created as part of a portfolio-ready response to an Upwork opportunity titled **"Personal Finance Snapshot App (Open Banking + AI Digest)"**, posted on May 1, 2026. The client wanted to validate a concept before full development: a lightweight consumer finance app that connects to bank accounts through Open Banking APIs and generates an AI-powered weekly digest of spending and saving habits.
+
+The project was scoped as a fixed-price advisory and prototyping engagement with a $1,000 client budget and an estimated duration of one to three months. The requested work was consultative: validate the concept, de-risk the technical architecture, and design the AI layer before moving into engineering.
 
 The core product challenge was not only technical. It was behavioral. The target user was financially disengaged, meaning the product had to deliver value without asking users to study dashboards, configure complex budgets, or spend time interpreting data.
 
 The guiding product phrase was:
 
 > low friction, high insight
+
+Another important phrase from the brief was:
+
+> a product people actually read every week
 
 ## Problem
 
@@ -21,9 +27,21 @@ The problem to solve:
 - Dashboards can show information without making it feel actionable.
 - Financial insights need to be specific, timely, and easy to understand.
 
+In my proposal, I framed the project as an interpretation product rather than simply a finance app. The main risks I called out were:
+
+- Bank-connection friction, especially around trust and UX.
+- Insight quality, because many financial "insights" are too generic to matter.
+- Recurrence risk, because a weekly digest only works if it creates immediate value.
+
 ## Proposed Solution
 
 OJO AI explores a narrative-first interface for personal finance. Instead of asking the user to inspect charts, the system interprets transaction patterns and explains what matters in plain language.
+
+The proposed system was organized into three layers:
+
+1. Data layer: Open Banking connections and API ingestion.
+2. Insight engine: pattern detection, anomaly logic, and AI interpretation.
+3. Delivery layer: digest format, triggers, and recurring user touchpoints.
 
 The prototype demonstrates a possible flow:
 
@@ -36,6 +54,8 @@ The prototype demonstrates a possible flow:
 ## Prototype Scope
 
 The goal was to demonstrate product thinking and execution speed, not to build a production banking integration.
+
+The live demo attached to the proposal positioned OJO as a functional exploration of the interpretation layer: turning transactional data into clear, actionable narrative.
 
 Included:
 
@@ -107,6 +127,15 @@ Future production architecture could include:
 - AI layer: LLM-generated summaries with deterministic guardrails
 - Jobs: weekly digest generation and notification scheduling
 
+The first engineering blueprint would likely define:
+
+- Account connection and consent flow.
+- Transaction ingestion and categorization.
+- Rules for detecting duplicate charges, recurring habits, and meaningful changes.
+- LLM prompt and response guardrails.
+- Weekly digest generation.
+- Feedback loops to improve relevance.
+
 ## Portfolio Takeaway
 
 OJO AI is a compact product prototype that shows the intersection of UX, fintech, and AI. It demonstrates how a technical financial concept can be translated into a user-facing experience that feels simple, specific, and useful.
@@ -137,4 +166,3 @@ This prototype makes several assumptions that would need validation:
 - Validate digest format with target users.
 - Explore email and mobile-first delivery.
 - Define compliance boundaries for financial advice versus financial education.
-

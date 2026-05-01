@@ -2,17 +2,23 @@
 
 OJO AI is an interactive frontend prototype that explores a simple idea: personal finance apps should explain money in language people actually read, not bury users in dashboards.
 
-The demo simulates an Open Banking / PSD2 data flow and turns mock bank transactions into clear narrative insights. It was built as a portfolio case study inspired by an Upwork proposal for a lightweight personal finance app with weekly AI-generated digests.
+The demo simulates an Open Banking / PSD2 data flow and turns mock bank transactions into clear narrative insights. It was built as a portfolio case study inspired by an Upwork brief titled **"Personal Finance Snapshot App (Open Banking + AI Digest)"**, posted on May 1, 2026.
 
 ## Why This Exists
 
-The original client brief focused on financially disengaged users: people who do not want to spend time configuring budgets, reading charts, or interpreting raw banking data. The product direction was "low friction, high insight": a weekly digest that helps users understand what matters without demanding constant attention.
+The original brief focused on financially disengaged users: people who find traditional budgeting apps too complex or time-consuming. The product direction was "low friction, high insight": a weekly AI-generated digest that helps users understand spending and saving habits in plain language, not charts and spreadsheets.
 
 OJO AI demonstrates that direction through a small, polished prototype:
 
 - Raw financial data is shown as a PSD2-style JSON payload.
 - A simulated narrative engine processes the transactions.
 - The final dashboard presents plain-language insights, alerts, and behavioral context.
+
+The proposal behind this prototype framed the product as an interpretation problem, not only a technical integration problem. The key layers were:
+
+- **Data layer**: Open Banking / API connection.
+- **Insight engine**: pattern detection plus AI logic.
+- **Delivery layer**: weekly digest and triggers people actually read.
 
 ## Demo Scenarios
 
@@ -61,6 +67,8 @@ If extended into a real MVP, the next layer would include:
 - A weekly digest experience through email, web, or mobile
 - User testing around insight relevance and digest frequency
 
+The strategic risks to validate early would be bank-connection friction, quality of insights, and whether a weekly digest creates enough recurring value.
+
 ## Getting Started
 
 Install dependencies:
@@ -91,4 +99,3 @@ npm run build
 ## Case Study
 
 For the product and portfolio story behind this prototype, see [CASE_STUDY.md](./CASE_STUDY.md).
-
