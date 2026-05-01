@@ -4,6 +4,8 @@ OJO AI is an interactive frontend prototype that explores a simple idea: persona
 
 The demo simulates an Open Banking / PSD2 data flow and turns mock bank transactions into clear narrative insights. It was built as a portfolio case study inspired by an Upwork brief titled **"Personal Finance Snapshot App (Open Banking + AI Digest)"**, posted on May 1, 2026.
 
+**Live demo:** [ojo-app-final.vercel.app](https://ojo-app-final.vercel.app)
+
 ## Why This Exists
 
 The original brief focused on financially disengaged users: people who find traditional budgeting apps too complex or time-consuming. The product direction was "low friction, high insight": a weekly AI-generated digest that helps users understand spending and saving habits in plain language, not charts and spreadsheets.
@@ -19,6 +21,16 @@ The proposal behind this prototype framed the product as an interpretation probl
 - **Data layer**: Open Banking / API connection.
 - **Insight engine**: pattern detection plus AI logic.
 - **Delivery layer**: weekly digest and triggers people actually read.
+
+## Screenshots
+
+| Scenario selection | PSD2 payload |
+| --- | --- |
+| ![OJO AI scenario selection](public/screenshots/01-scenario-selection-full.png) | ![PSD2 payload preview](public/screenshots/02-psd2-payload-full.png) |
+
+| Processing engine | Narrative dashboard |
+| --- | --- |
+| ![Simulated OJO processing engine](public/screenshots/03-processing-engine-full.png) | ![Narrative financial dashboard](public/screenshots/04-narrative-dashboard-full.png) |
 
 ## Demo Scenarios
 

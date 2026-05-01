@@ -57,6 +57,8 @@ The goal was to demonstrate product thinking and execution speed, not to build a
 
 The live demo attached to the proposal positioned OJO as a functional exploration of the interpretation layer: turning transactional data into clear, actionable narrative.
 
+Live prototype: [ojo-app-final.vercel.app](https://ojo-app-final.vercel.app)
+
 Included:
 
 - A frontend-only interactive experience
