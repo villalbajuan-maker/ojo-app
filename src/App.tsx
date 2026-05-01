@@ -185,6 +185,29 @@ const scenarios: ScenarioData[] = [
   },
 ];
 
+const appStates: AppState[] = ['selection', 'injection', 'processing', 'dashboard'];
+
+function getInitialDemoState(): { state: AppState; scenario: ScenarioData | null } {
+  const params = new URLSearchParams(window.location.search);
+  const scenarioId = params.get('scenario') as ScenarioId | null;
+  const view = params.get('view') as AppState | null;
+  const scenario = scenarios.find((s) => s.id === scenarioId) ?? null;
+
+  if (scenario && view && appStates.includes(view)) {
+    return { state: view, scenario };
+  }
+
+  return { state: 'selection', scenario: null };
+}
+
+function useScreenshotMode() {
+  useEffect(() => {
+    const enabled = new URLSearchParams(window.location.search).has('screenshot');
+    document.documentElement.classList.toggle('screenshot-mode', enabled);
+    return () => document.documentElement.classList.remove('screenshot-mode');
+  }, []);
+}
+
 // ─── Terminal Logs ─────────────────────────────────────────────────────────────
 
 const getTerminalLogs = (scenario: ScenarioData) => [
@@ -1082,8 +1105,10 @@ function DashboardView({ scenario, onReset }: { scenario: ScenarioData; onReset:
 // ─── App Root ──────────────────────────────────────────────────────────────────
 
 export default function App() {
-  const [appState, setAppState] = useState<AppState>('selection');
-  const [activeScenario, setActiveScenario] = useState<ScenarioData | null>(null);
+  useScreenshotMode();
+  const initialDemoState = useMemo(() => getInitialDemoState(), []);
+  const [appState, setAppState] = useState<AppState>(initialDemoState.state);
+  const [activeScenario, setActiveScenario] = useState<ScenarioData | null>(initialDemoState.scenario);
 
   const handleSelect = useCallback((s: ScenarioData) => { setActiveScenario(s); setAppState('injection'); }, []);
   const handleExecute = useCallback(() => setAppState('processing'), []);
